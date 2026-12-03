@@ -22,6 +22,7 @@
     "url": "https://github.com/DinhTanMinh2324802010289/notes-api-2324802010289/issues"
   },
   "homepage": "https://github.com/DinhTanMinh2324802010289/notes-api-2324802010289#readme",
+  "engines": { "node": "22.x" },
   "dependencies": {
     "@supabase/supabase-js": "^2.119.1",
     "bcryptjs": "^3.0.3",
